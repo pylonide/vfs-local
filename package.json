@@ -23,7 +23,7 @@
   "main": "localfs.js",
   "dependencies": {
     "simple-mime": "~0.1.0",
-    "node-pty": "1.2.0-beta.18"
+    "node-pty": "1.2.0-beta.19"
   },
   "devDependencies": {
     "chai": "~6.3.0",
